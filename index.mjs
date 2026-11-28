@@ -12,7 +12,7 @@ import { flatten } from "./prompt.mjs"
 const ID = "dola-work"
 const BASE = "https://dola-work.invalid/v1"
 
-const BUSY = (name) => `${name}正在运行。${name}同时只能开一个，插件要用自己的${name}窗口：请先退出${name}（⌘Q）再试。`
+const BUSY = (name) => `${name}正在运行。同一个 App 在 macOS 上只能开一个窗口，插件要用自己的那一个：先退出它（⌘Q），再点一次重试。你的登录和历史都在，不会丢。`
 
 const json = (status, message, type) =>
   new Response(JSON.stringify({ error: { message, type } }), { status, headers: { "Content-Type": "application/json" } })
