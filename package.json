@@ -28,7 +28,7 @@
     "cici",
     "bytedance"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "exports": {
     ".": "./opencode2.mjs"
   },
